@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marlowe Ledger — Household Budget</title>
+<meta name="description" content="The Marlowe household budget: income, spending by category, budgets, savings goals and reports for November 2026.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">Marlowe Ledger</a>
+    <p class="brand-sub">The Marlowe household budget · Portland, Oregon</p>
+    <nav aria-label="Sections">
+      <a href="#/">Dashboard</a>
+      <a href="#/transactions">Transactions</a>
+      <a href="#/budgets">Budgets</a>
+      <a href="#/goals">Goals</a>
+      <a href="#/reports">Reports</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="app"></main>
+<section class="wrap">
+  <div class="card bills-card">
+    <h2>Upcoming bills</h2>
+    <ul id="bills" class="bills"></ul>
+    <p class="fine">Bills are scheduled from the household's regular payees; amounts marked Estimated use last month's bill.</p>
+  </div>
+</section>
+<footer class="wrap site-footer">
+  <p>All figures come from the Marlowe household ledger in this site's own files — every total is summed from its transactions, so the dashboard, budgets and reports always agree. November covers 1–27 Nov 2026; October is a closed month.</p>
+  <p>Marlowe Ledger is an original demo household budget site, built for the make.fun best household budget site bounty. The Marlowe family is fictional; the arithmetic is real.</p>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
